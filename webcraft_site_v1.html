@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="WebCraft — создание современных сайтов для бизнеса и частных специалистов.">
+  <title>WebCraft — сайты для вашего бизнеса</title>
+  <style>
+    :root{--bg:#f7f8fa;--surface:#fff;--ink:#15171b;--muted:#69707c;--line:#e7e9ee;--accent:#4263eb;--accent-soft:#edf1ff;--radius:22px;--max:1120px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .header{position:sticky;top:0;z-index:10;background:rgba(247,248,250,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(231,233,238,.8)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{font-size:25px;font-weight:850;letter-spacing:-1.3px}.logo span{color:var(--accent)}
+    .navlinks{display:flex;gap:26px;color:#555d69;font-size:14px}
+    .navlinks a:hover{color:var(--accent)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 20px;font-weight:700;font-size:14px;transition:.2s}
+    .nav-cta,.btn.primary{background:var(--ink);color:#fff}
+    .nav-cta:hover,.btn.primary:hover{background:var(--accent);transform:translateY(-2px)}
+    .menu{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px}
+    .hero{padding:104px 0 82px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent);background:var(--accent-soft);padding:8px 13px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+    .dot{width:7px;height:7px;border-radius:50%;background:#4263eb}
+    h1{font-size:clamp(44px,7vw,82px);line-height:1.02;letter-spacing:-.065em;max-width:850px;margin:25px 0 22px}
+    h1 em{font-style:normal;color:var(--accent)}
+    .lead{max-width:590px;color:var(--muted);font-size:18px;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn.secondary{border:1px solid var(--line);background:#fff}
+    .btn.secondary:hover{border-color:var(--accent);color:var(--accent)}
+    .hero-note{margin-top:42px;padding-top:20px;border-top:1px solid var(--line);display:flex;gap:28px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    .hero-note strong{color:var(--ink)}
+    section{padding:76px 0}
+    .section-top{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}
+    .kicker{color:var(--accent);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+    h2{font-size:clamp(32px,4.5vw,48px);line-height:1.08;letter-spacing:-.045em;margin:10px 0 0}
+    .section-desc{max-width:420px;color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;min-height:220px}
+    .icon{width:42px;height:42px;border-radius:13px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:20px;margin-bottom:28px}
+    .card h3{margin:0 0 8px;font-size:18px;letter-spacing:-.02em}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+    .project-art{height:190px;padding:18px;background:linear-gradient(135deg,#eef1f7,#fff);display:flex;align-items:center;justify-content:center}
+    .mock{width:86%;height:145px;background:#fff;border:1px solid #e6e8ed;border-radius:12px;box-shadow:0 12px 35px rgba(20,30,55,.08);padding:13px;overflow:hidden}
+    .mock-bar{height:8px;width:42%;background:#20232b;border-radius:5px;margin-bottom:13px}
+    .mock-line{height:5px;width:72%;background:#e8eaf0;border-radius:5px;margin:7px 0}
+    .mock-blocks{display:flex;gap:7px;margin-top:13px}
+    .mock-blocks i{display:block;height:54px;flex:1;background:#edf1ff;border-radius:6px}
+    .project:nth-child(2) .project-art{background:linear-gradient(135deg,#e9f2ef,#fff)}
+    .project:nth-child(2) .mock-blocks i{background:#e3eee9}
+    .project:nth-child(3) .project-art{background:linear-gradient(135deg,#f3eefa,#fff)}
+    .project:nth-child(3) .mock-blocks i{background:#eee5f7}
+    .project-info{padding:20px}
+    .tag{font-size:11px;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.07em}
+    .project-info h3{margin:7px 0 5px;font-size:19px}
+    .project-info p{margin:0;color:var(--muted);font-size:13px}
+    .notice{margin-top:16px;color:var(--muted);font-size:12px}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:step}
+    .step{padding:22px;background:#fff;border:1px solid var(--line);border-radius:18px;counter-increment:step}
+    .step:before{content:"0" counter(step);display:block;color:var(--accent);font-weight:850;font-size:13px;margin-bottom:28px}
+    .step h3{font-size:17px;margin:0 0 7px}.step p{font-size:13px;color:var(--muted);margin:0}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .price-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+    .price-card.featured{border:1.5px solid var(--accent);box-shadow:0 12px 35px rgba(66,99,235,.08)}
+    .price-card h3{margin:0;font-size:18px}.price{font-size:34px;font-weight:850;letter-spacing:-1.5px;margin:15px 0 4px}
+    .price-card p{color:var(--muted);font-size:13px;margin:0 0 20px}
+    .price-card ul{padding-left:18px;color:#4f5662;font-size:13px;line-height:2}
+    .price-card .btn{width:100%;margin-top:10px}
+    .contact{background:#171a20;color:#fff;border-radius:30px;padding:54px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact h2{max-width:580px}.contact p{color:#aeb4c0;max-width:500px}
+    .contact .btn.primary{background:#fff;color:#171a20}.contact .btn.primary:hover{background:var(--accent);color:#fff}
+    .contact .btn.secondary{background:transparent;color:#fff;border-color:#454a55}
+    footer{padding:30px 0 42px;color:var(--muted);font-size:12px}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding-top:22px}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.menu{display:block}.portfolio{grid-template-columns:1fr 1fr}.section-top{display:block}.section-desc{margin-top:14px}.contact{padding:38px;display:block}.contact .actions{margin-top:24px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:66px}.nav-cta{padding:10px 14px;font-size:12px}.hero{padding:75px 0 55px}h1{font-size:48px}.lead{font-size:16px}.hero-note{gap:12px;display:grid}.grid,.portfolio,.process,.pricing{grid-template-columns:1fr}.card{min-height:unset}.icon{margin-bottom:18px}.project-art{height:175px}.contact{padding:28px 22px;border-radius:22px}.footer-row{display:block}.footer-row span{display:block;margin-top:8px}}
+  </style>
+</head>
+<body>
+  <!-- Перед публикацией замените CONTACT_TELEGRAM и CONTACT_WHATSAPP на реальные контакты. -->
+  <header class="header">
+    <div class="wrap nav">
+      <a class="logo" href="#top">WebCraft<span>.</span></a>
+      <nav class="navlinks" aria-label="Основная навигация">
+        <a href="#services">Услуги</a><a href="#work">Портфолио</a><a href="#process">Как работаем</a><a href="#prices">Цены</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Обсудить проект ↗</a>
+      <button class="menu" aria-label="Открыть контакты" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="eyebrow"><span class="dot"></span> Веб-студия для вашего проекта</div>
+      <h1>Сайты, которые<br><em>работают</em> на вас.</h1>
+      <p class="lead">Создаём современные сайты для бизнеса и частных специалистов. Продумываем структуру, дизайн и удобство — от первой идеи до публикации.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Обсудить проект <span>↗</span></a>
+        <a class="btn secondary" href="#work">Посмотреть работы</a>
+      </div>
+      <div class="hero-note">
+        <span><strong>01.</strong> Понятный процесс</span>
+        <span><strong>02.</strong> Адаптация под телефон</span>
+        <span><strong>03.</strong> Прозрачная стоимость до старта</span>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-top">
+          <div><div class="kicker">Что мы делаем</div><h2>Решения под ваши задачи</h2></div>
+          <p class="section-desc">Не усложняем там, где это не нужно. Подбираем формат сайта под вашу услугу, аудиторию и бюджет.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><div class="icon">▣</div><h3>Сайт-визитка</h3><p>Расскажем о вас, услугах и контактах на аккуратной странице.</p></article>
+          <article class="card"><div class="icon">↗</div><h3>Лендинг</h3><p>Структурированная страница, которая помогает представить продукт и получить обращение.</p></article>
+          <article class="card"><div class="icon">✳</div><h3>Интерактивный сайт</h3><p>Анкеты, тесты, викторины и другие проекты с интерактивными элементами.</p></article>
+          <article class="card"><div class="icon">▤</div><h3>Портфолио</h3><p>Покажем ваши работы, опыт и преимущества в едином стиле.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-top">
+          <div><div class="kicker">Избранные концепты</div><h2>Примеры направлений</h2></div>
+          <p class="section-desc">Показываем, как могут выглядеть сайты для разных сфер. Эти карточки — демонстрационные концепции.</p>
+        </div>
+        <div class="portfolio">
+          <article class="project"><div class="project-art"><div class="mock"><div class="mock-bar"></div><div class="mock-line"></div><div class="mock-line" style="width:55%"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-info"><span class="tag">Концепт · Услуги</span><h3>Barber Studio</h3><p>Пример сайта барбершопа с услугами и записью.</p></div></article>
+          <article class="project"><div class="project-art"><div class="mock"><div class="mock-bar" style="width:35%"></div><div class="mock-line"></div><div class="mock-line" style="width:62%"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-info"><span class="tag">Концепт · Авто</span><h3>Auto Care</h3><p>Пример страницы автомойки или детейлинг-центра.</p></div></article>
+          <article class="project"><div class="project-art"><div class="mock"><div class="mock-bar" style="width:48%"></div><div class="mock-line"></div><div class="mock-line" style="width:58%"></div><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><div class="project-info"><span class="tag">Концепт · Beauty</span><h3>Beauty Space</h3><p>Пример сайта салона красоты с прайсом и контактами.</p></div></article>
+        </div>
+        <p class="notice">* Это демонстрационные макеты, не реальные клиентские проекты.</p>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="wrap">
+        <div class="section-top"><div><div class="kicker">Простой процесс</div><h2>От идеи до запуска</h2></div><p class="section-desc">Вы заранее понимаете этапы, сроки и стоимость работ.</p></div>
+        <div class="process">
+          <article class="step"><h3>Знакомимся</h3><p>Обсуждаем задачу, аудиторию и нужные функции.</p></article>
+          <article class="step"><h3>Согласовываем</h3><p>Фиксируем структуру, цену, сроки и материалы.</p></article>
+          <article class="step"><h3>Разрабатываем</h3><p>Создаём дизайн, собираем сайт и проверяем мобильную версию.</p></article>
+          <article class="step"><h3>Запускаем</h3><p>Публикуем сайт и передаём доступы и инструкции.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <div class="wrap">
+        <div class="section-top"><div><div class="kicker">Стартовые ориентиры</div><h2>Понятные цены</h2></div><p class="section-desc">Точная стоимость зависит от объёма, функций и материалов. Финальную цену согласуем до начала работ.</p></div>
+        <div class="pricing">
+          <article class="price-card"><h3>Визитка</h3><div class="price">от 4 000 ₽</div><p>Для специалиста или небольшой компании.</p><ul><li>Основная информация</li><li>Услуги и контакты</li><li>Адаптация под телефон</li></ul><a class="btn secondary" href="#contact">Обсудить</a></article>
+          <article class="price-card featured"><h3>Лендинг</h3><div class="price">от 7 000 ₽</div><p>Для услуги, продукта или предложения.</p><ul><li>Блоки о продукте</li><li>Преимущества и заявки</li><li>Адаптивный дизайн</li></ul><a class="btn primary" href="#contact">Обсудить проект</a></article>
+          <article class="price-card"><h3>Интерактивный</h3><div class="price">от 5 000 ₽</div><p>Для тестов, анкет и специальных проектов.</p><ul><li>Интерактивные сценарии</li><li>Формы и реакции</li><li>Дополнительная логика по задаче</li></ul><a class="btn secondary" href="#contact">Обсудить</a></article>
+        </div>
+        <p class="notice">Цены указаны как стартовые предложения. Домен, платные сервисы, сложные интеграции и дальнейшая поддержка рассчитываются отдельно.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="kicker" style="color:#9eafff">Есть идея?</div><h2>Давайте создадим ваш сайт.</h2><p>Напишите нам, расскажите о задаче — обсудим подходящий формат, сроки и бюджет.</p></div>
+          <div class="actions">
+            <a class="btn primary" href="https://t.me/CONTACT_TELEGRAM" target="_blank" rel="noopener">Telegram ↗</a>
+            <a class="btn secondary" href="https://wa.me/CONTACT_WHATSAPP" target="_blank" rel="noopener">WhatsApp ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><a class="logo" href="#top">WebCraft<span>.</span></a><span>© 2026 WebCraft. Создание сайтов.</span><span>Работаем онлайн</span></div></footer>
+</body>
+</html>
