@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Business Card — WebCraft</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f6f8;color:#18202b;line-height:1.6}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:white}
+.logo{font-size:23px;font-weight:800;letter-spacing:-1px}
+.logo span{color:#5578ed}
+header a,.btn{text-decoration:none;color:white;background:#18202b;padding:12px 20px;border-radius:9px;font-size:14px}
+.hero{padding:85px 8%;background:linear-gradient(120deg,#17233d,#354f83);color:white}
+.tag{color:#a9c1ff;text-transform:uppercase;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.08;max-width:750px;margin:22px 0}
+.hero p{max-width:550px;color:#d9e1f3;font-size:17px;margin-bottom:30px}
+.hero .btn{background:#fff;color:#18202b;display:inline-block;font-weight:bold}
+section{padding:65px 8%}
+h2{font-size:32px;margin-bottom:14px}
+.lead{color:#667085;max-width:650px;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:white;border:1px solid #e8ebf0;border-radius:16px;padding:25px}
+.card h3{margin:12px 0 8px}
+.card p{color:#667085;font-size:14px}
+.number{font-size:27px;color:#5578ed;font-weight:bold}
+.about{background:white}
+.contact{background:#e9eefb;text-align:center}
+.contact p{color:#667085;margin:12px auto 25px;max-width:520px}
+.contact .btn{display:inline-block;background:#5578ed}
+footer{text-align:center;padding:25px;color:#8a93a3;font-size:13px}
+.back{color:#5578ed;text-decoration:none}
+@media(max-width:600px){header{padding:18px 5%}.hero{padding:65px 6%}section{padding:50px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">BUSINESS<span>.</span></div>
+<a href="index.html">WebCraft</a>
+</header>
+
+<div class="hero">
+<div class="tag">Ваш надёжный партнёр</div>
+<h1>Ваш бизнес заслуживает достойного представления</h1>
+<p>Помогаем клиентам узнать о вашей компании, познакомиться с услугами и быстро связаться с вами.</p>
+<a class="btn" href="#contact">Связаться с нами</a>
+</div>
+
+<section>
+<h2>Чем мы полезны</h2>
+<p class="lead">Всё самое важное о компании — в одном удобном месте.</p>
+<div class="cards">
+<div class="card"><div class="number">01</div><h3>Опыт и качество</h3><p>Ответственный подход к каждому проекту и внимание к деталям.</p></div>
+<div class="card"><div class="number">02</div><h3>Понятные услуги</h3><p>Клиент сразу понимает, чем занимается компания и что может получить.</p></div>
+<div class="card"><div class="number">03</div><h3>Удобная связь</h3><p>Возможность быстро задать вопрос и обсудить сотрудничество.</p></div>
+</div>
+</section>
+
+<section class="about">
+<h2>О компании</h2>
+<p class="lead">Мы создаём решения, которые помогают нашим клиентам развиваться. Здесь можно рассказать об истории компании, команде, принципах работы и достижениях.</p>
+<div class="cards">
+<div class="card"><h3>Наша задача</h3><p>Сделать взаимодействие с клиентами простым и комфортным.</p></div>
+<div class="card"><h3>Наш подход</h3><p>Индивидуально подходим к задачам и ценим доверие клиентов.</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Готовы обсудить сотрудничество?</h2>
+<p>Свяжитесь с нами, чтобы узнать подробности и получить консультацию.</p>
+<a class="btn" href="https://t.me/truxds">Написать нам</a>
+</section>
+
+<footer>
+Демонстрационный проект от WebCraft · <a class="back" href="index.html">На главную</a>
+</footer>
+
+</body>
+</html>
