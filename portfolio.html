@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — WebCraft</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f6f5f2;color:#20201e}
+header{padding:25px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:800;letter-spacing:-1px}
+.logo span{color:#b18a60}
+header a{color:#20201e;text-decoration:none;font-size:14px}
+.hero{padding:85px 8% 65px;background:#e9e4dc}
+.tag{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#96734e}
+h1{font-size:clamp(42px,8vw,82px);line-height:1.02;max-width:850px;margin:25px 0}
+.hero p{font-size:17px;color:#666;max-width:520px;line-height:1.7}
+section{padding:65px 8%}
+.heading{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:30px}
+h2{font-size:32px}
+.heading p{color:#888;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project{background:white;border-radius:15px;overflow:hidden}
+.project img{width:100%;height:280px;object-fit:cover;display:block}
+.info{padding:20px}
+.info h3{font-size:20px;margin-bottom:7px}
+.info p{font-size:14px;color:#777}
+.about{background:white;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about p{color:#777;line-height:1.8}
+.contact{background:#242421;color:white;text-align:center}
+.contact p{color:#c4c1ba;margin:15px auto 28px;max-width:500px;line-height:1.7}
+.btn{display:inline-block;background:#b18a60;color:white;text-decoration:none;padding:15px 25px;border-radius:8px;font-size:14px}
+footer{text-align:center;padding:25px;color:#888;font-size:13px}
+footer a{color:#96734e;text-decoration:none}
+@media(max-width:650px){
+header{padding:20px 5%}
+.hero{padding:65px 6%}
+section{padding:50px 6%}
+.gallery{grid-template-columns:1fr}
+.project img{height:240px}
+.about{grid-template-columns:1fr}
+.heading{display:block}
+.heading p{margin-top:8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">PORTFOLIO<span>.</span></div>
+<a href="index.html">← WebCraft</a>
+</header>
+
+<div class="hero">
+<div class="tag">Творчество · Идеи · Результат</div>
+<h1>Создаю визуальные истории</h1>
+<p>Пространство моих работ, проектов и творческих решений. Здесь собраны идеи, которые стали реальностью.</p>
+</div>
+
+<section>
+<div class="heading">
+<h2>Избранные проекты</h2>
+<p>Работы и направления</p>
+</div>
+<div class="gallery">
+<div class="project">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900" alt="Современный интерьер">
+<div class="info"><h3>Пространство</h3><p>Визуальная концепция и дизайн</p></div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900" alt="Модная коллекция">
+<div class="info"><h3>Стиль</h3><p>Работа с образом и деталями</p></div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=900" alt="Рабочее пространство">
+<div class="info"><h3>Атмосфера</h3><p>Композиция и визуальный стиль</p></div>
+</div>
+<div class="project">
+<img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900" alt="Современный офис">
+<div class="info"><h3>Рабочая среда</h3><p>Пространство для новых идей</p></div>
+</div>
+</div>
+</section>
+
+<section class="about">
+<div>
+<div class="tag">Обо мне</div>
+<h2 style="margin-top:15px">Идеи заслуживают красивой реализации</h2>
+</div>
+<p>Я верю, что сильный проект начинается с идеи и внимания к деталям. В этом портфолио собраны работы, подходы и решения, отражающие мой стиль и профессиональный взгляд.</p>
+</section>
+
+<section class="contact">
+<div class="tag">Сотрудничество</div>
+<h2 style="margin-top:15px">Есть интересный проект?</h2>
+<p>Давайте обсудим вашу идею и создадим что-то особенное вместе.</p>
+<a class="btn" href="https://t.me/truxds">Обсудить проект</a>
+</section>
+
+<footer>
+Демонстрационный проект от WebCraft · <a href="index.html">На главную</a>
+</footer>
+
+</body>
+</html>
